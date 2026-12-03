@@ -1,0 +1,36 @@
+
+---
+title: "Explainable Evaluation of Synthetic Clinical Notes"
+description: "PhD research project — ongoing research."
+author: "Nyamvula Chakaya"
+date: "2026-09-01"
+date-format: "MMMM YYYY"
+published-title: "Project Date"
+categories: [Synthetic Data, XAI, NLP, LLMs]
+---
+
+## Project Overview
+
+This project investigates the use of explainable artificial intelligence to evaluate synthetic clinical notes, moving beyond traditional aggregate evaluation metrics towards interpretable, record-level assessments.
+
+## Research Objectives
+
+- Evaluate differences between real and synthetic clinical notes.
+- Investigate the linguistic and structural characteristics of generated clinical text.
+- Develop interpretable approaches to synthetic data evaluation.
+- Identify actionable insights to inform synthetic data generation and refinement.
+
+## Methodology
+
+- Clinical note preprocessing.
+- Synthetic clinical note generation.
+- Real versus synthetic data classification.
+- Explainable evaluation using XAI techniques.
+
+## Affiliation
+
+University of Bristol - Pro-AI CDT.
+
+## Project Resources
+
+[View GitHub Repository](https://github.com/chakaya-bristol/Synthetic-Notes-Evaluation)

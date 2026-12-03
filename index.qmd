@@ -1,12 +1,39 @@
 ---
-title: "My research in Practice-Oriented Artificial Intelligence"
-author: "A.N. Other (edit at the top of index.qmd)"
+title: "About Me"
+subtitle: "PhD Researcher | University of Bristol"
 ---
 
-My name is {{< meta author >}} and I am a PhD student at the {{< var cdt-full >}}. 
-This is my professional website where I describe my main research area, ongoing projects, publications, and other AI-related activities. 
+I am a PhD researcher at the University of Bristol, affiliated with the {{< var cdt-full >}}, funded by UK Research and Innovation (UKRI).
 
-{{< var todo >}}
+My research focuses on the explainable evaluation of synthetic data, exploring how explainable artificial intelligence (XAI) can be leveraged to understand, assess and improve the quality of synthetically generated data. My broader interests lie in developing transparent, interpretable and trustworthy artificial intelligence systems.
+
+Before beginning my PhD, I completed an MSc in Artificial Intelligence and Data Science with Distinction at Keele University. During my master's degree, I undertook a research placement at the Jean Golding Institute, University of Bristol, and received the award for Best Performance in the MSc Industrial Placement.
+
+I also have a professional background in data science and business intelligence 
+
+## Research Interests
+
+- Explainable Artificial Intelligence (XAI)
+- Synthetic Data Generation and Evaluation
+- Large Language Models (LLMs)
+- Natural Language Processing (NLP)
+- Trustworthy and Responsible AI
+
+## Education
+
+- **PhD in Practice-Oriented Artificial Intelligence**  
+  University of Bristol | 2025 – Present
+
+- **MSc Artificial Intelligence and Data Science (Distinction)**  
+  Keele University | 2023 – 2024
+
+- **BSc Informatics and Computer Science**  
+  Strathmore University | 2022
+
+## Awards and Scholarships
+
+- UKRI Doctoral Training Studentship
+- Best Performance in the MSc Industrial Placement, Keele University
 
 ---
 

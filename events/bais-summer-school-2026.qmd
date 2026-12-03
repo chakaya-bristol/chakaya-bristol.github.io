@@ -1,0 +1,34 @@
+---
+title: "Bristol AI Summer School (BAIS) 2026"
+description: "A three-day summer school exploring Human-Centred Artificial Intelligence."
+date: "2026-09-08"
+date-format: "MMMM YYYY"
+published-title: "Event Date"
+categories: [Summer School, Human-Centred AI]
+---
+
+## Event Overview
+
+I attended the Bristol AI Summer School (BAIS) 2026, jointly organised by the Interactive AI and Practice-Oriented AI Centres for Doctoral Training at the University of Bristol.
+
+The three-day summer school focused on Human-Centred AI, bringing together researchers and experts from academia and industry to explore recent developments in artificial intelligence.
+
+## Event Details
+
+- **Date:** 8–10 September 2026
+- **Location:** Engineers' House, Bristol, United Kingdom
+- **Participation:** Attendee
+
+## Programme Highlights
+
+- Multimodal explainability
+- Reasoning and generalisation in large language models
+- Human-centred artificial intelligence
+- AI trust and security
+- Responsible Research and Innovation (RRI)
+- AI ethics and sustainability
+- Doctoral research poster sessions
+
+## Resources
+
+[Official BAIS 2026 Programme](https://www.bristol.ac.uk/cdt/interactive-ai/events/bais-summer-school-2026/)

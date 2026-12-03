@@ -1,8 +1,11 @@
+
 ---
-title: "AI-Related Projects"
+title: "Research Projects"
 listing:
     contents: projects
     sort: date desc
 ---
 
-Click on one of the headers below to find out about AI-related projects I am or have been involved in. 
+This page showcases my current and previous research projects in artificial intelligence, with a particular focus on synthetic data generation, evaluation and explainability.
+
+Click on a project below to learn more about its objectives, methodologies and associated resources.

@@ -1,9 +1,10 @@
 ---
-title: "My Publications"
+title: "Publications"
 listing:
     contents: publications
     sort: date desc
 ---
 
-I have (co-)authored the following workshop, conference and journal papers. 
-Click through to find out more and see a full citation. 
+This page is dedicated to my academic publications, including journal articles, conference papers, workshop papers and preprints.
+
+Publications will be added as they become available.

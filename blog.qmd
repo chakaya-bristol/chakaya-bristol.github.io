@@ -12,4 +12,8 @@ listing:
 comments: false
 ---
 
-Here I collect my blog posts about current issues in AI research. 
+A space where I share my thoughts, experiences and insights on artificial intelligence, research and my doctoral journey.
+
+I explore topics relating to explainable AI, synthetic data, large language models and emerging developments in artificial intelligence, alongside reflections on my experiences as a researcher.
+
+Stay tuned for upcoming posts.

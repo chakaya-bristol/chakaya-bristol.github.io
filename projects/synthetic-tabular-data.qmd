@@ -1,0 +1,37 @@
+
+---
+title: "Synthetic Tabular Data Generation using GANs"
+description: "Completed MSc research placement at the Jean Golding Institute, University of Bristol."
+author: "Nyamvula Chakaya"
+date: "2024-09-01"
+date-format: "MMMM YYYY"
+published-title: "Project Date"
+categories: [Synthetic Data, GANs, Tabular Data]
+---
+
+## Project Overview
+
+This project was conducted during my MSc research placement at the Jean Golding Institute, University of Bristol, in the summer of 2024.
+
+The research focused on generating synthetic tabular data for electronic health records using Generative Adversarial Networks (GANs), alongside exploring approaches to benchmarking synthetic data quality.
+
+## Research Objectives
+
+- Investigate generative approaches to synthetic tabular data.
+- Explore the application of GANs to healthcare data.
+- Evaluate and benchmark the quality of generated synthetic data.
+- Investigate the potential of synthetic data as an alternative to sensitive real-world datasets.
+
+## Affiliation
+
+Jean Golding Institute, University of Bristol.
+
+MSc Industrial Research Placement — Keele University.
+
+## Recognition
+
+Awarded Best Performance in the MSc Industrial Placement by Keele University.
+
+## Project Resources
+
+[View GitHub Repository](https://github.com/chakaya/Synthetic-Data-Generation)

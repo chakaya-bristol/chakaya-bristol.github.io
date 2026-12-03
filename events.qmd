@@ -3,6 +3,9 @@ title: "Events"
 listing:
     contents: events
     sort: "date desc"
+    date-format: "MMMM YYYY"
 ---
 
-AI researchers attend many academic events, such as conferences, workshops, summer schools etc., to advertise their work and learn about the latest developments. Here I keep track of the relevant events I have attended or helped organise. 
+This page documents my participation in academic and research-related events, including conferences, workshops, seminars, summer schools and research presentations.
+
+These activities provide opportunities to engage with the wider research community, exchange ideas, share research and explore developments in artificial intelligence.

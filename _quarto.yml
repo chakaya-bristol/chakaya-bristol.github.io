@@ -1,8 +1,10 @@
+
 project:
   type: website
 
 website:
-  title: "A.N. Other's academic homepage (edit in _quarto.yml)"
+  title: "Nyamvula Chakaya"
+
   navbar:
     left:
       - href: index.qmd
@@ -17,30 +19,30 @@ website:
         text: Events
       - href: blog.qmd
         text: Blog
+
   sidebar:
     style: "docked"
-    logo: "./images/user_image.png"
+    logo: "./images/profile.jpeg"
     search: true
     collapse-level: 2
     contents:
       - icon: github
-        text: Github
-        url: https://github.com/IntelligentSystemsLaboratory
-      - icon: twitter
-        text: Twitter
-        url: https://twitter.com/Bristol_AI_CDT
+        text: GitHub
+        url: https://github.com/chakaya-bristol
+
+      - icon: linkedin
+        text: LinkedIn
+        url: "https://www.linkedin.com/in/nyamvula-chakaya-7a3200187/"
+
       - icon: envelope
-        text: "Email"
-        url: mailto:ck22122@bristol.ac.uk
-      - text: "Google Scholar"
-        url: https://scholar.google.com/citations?user=<google-scholar-user>
+        text: Email
+        url: mailto:nyamvula.chakaya@bristol.ac.uk
+
       - text: Pro-AI CDT
         url: https://www.bristol.ac.uk/cdt/practice-oriented-ai/
+
 format:
   html:
-    theme: cosmo
+    theme: litera
     css: styles.css
     toc: true
-
-
-

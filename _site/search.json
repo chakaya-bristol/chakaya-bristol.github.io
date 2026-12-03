@@ -1,44 +1,219 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "My Personal Webpage",
-    "section": "",
-    "text": "Welcome to my personal page! I thrive on solving complex problems and love turning innovative ideas into reality. Whether I’m coding, designing, or exploring new fields, I bring dedication and curiosity to everything I do. Outside of work, I enjoy hiking, reading science fiction, and experimenting with new recipes. Here, you’ll find insights into my projects, interests, and the journey I’m on to make a positive impact in the world. Thank you for visiting, and I hope you find something that inspires you!\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "I’m a first-year PhD student with a passion for pushing the boundaries of knowledge in AI. With a strong background in Computer Science, my research focuses on Practive Oriented AI, aiming to contribute to meaningful advancements and solutions."
-  },
-  {
     "objectID": "blog.html",
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Another blogpost example\n\n\n\n\n\n\n\nblog post\n\n\n\n\n\n\n\n\n\n \n\n\n\n\n  \n\n\n\n\nBlogpost Example\n\n\n\n\n\n\n\nblog post\n\n\n\n\n\n\n\n\n\n \n\n\n\n\nNo matching items"
+    "text": "A space where I share my thoughts, experiences and insights on artificial intelligence, research and my doctoral journey.\nI explore topics relating to explainable AI, synthetic data, large language models and emerging developments in artificial intelligence, alongside reflections on my experiences as a researcher.\nStay tuned for upcoming posts.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "posts/post.html",
-    "href": "posts/post.html",
-    "title": "Another blogpost example",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    "text": "This page is dedicated to my academic publications, including journal articles, conference papers, workshop papers and preprints.\nPublications will be added as they become available.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "posts/another_post.html",
-    "href": "posts/another_post.html",
-    "title": "Blogpost Example",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Research Projects",
     "section": "",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    "text": "This page showcases my current and previous research projects in artificial intelligence, with a particular focus on synthetic data generation, evaluation and explainability.\nClick on a project below to learn more about its objectives, methodologies and associated resources.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExplainable Evaluation of Synthetic Clinical Notes\n\n\n\nPhD research project — ongoing research.\n\n\n\n\n\n\nSep 1, 2026\n\n\nNyamvula Chakaya\n\n\n\n\n\n\n\n\n\n\n\n\nSynthetic Tabular Data Generation using GANs\n\n\n\nCompleted MSc research placement at the Jean Golding Institute, University of Bristol.\n\n\n\n\n\n\nSep 1, 2024\n\n\nNyamvula Chakaya\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "papers.html",
-    "href": "papers.html",
-    "title": "Papers",
+    "objectID": "projects/synthetic-clinical-notes.html",
+    "href": "projects/synthetic-clinical-notes.html",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
     "section": "",
-    "text": "2024\n\nResearcher (2024). A very Cool AI Paper. arXiv 2402.10951."
+    "text": "This project investigates the use of explainable artificial intelligence to evaluate synthetic clinical notes, moving beyond traditional aggregate evaluation metrics towards interpretable, record-level assessments."
+  },
+  {
+    "objectID": "projects/synthetic-clinical-notes.html#project-overview",
+    "href": "projects/synthetic-clinical-notes.html#project-overview",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
+    "section": "",
+    "text": "This project investigates the use of explainable artificial intelligence to evaluate synthetic clinical notes, moving beyond traditional aggregate evaluation metrics towards interpretable, record-level assessments."
+  },
+  {
+    "objectID": "projects/synthetic-clinical-notes.html#research-objectives",
+    "href": "projects/synthetic-clinical-notes.html#research-objectives",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
+    "section": "Research Objectives",
+    "text": "Research Objectives\n\nEvaluate differences between real and synthetic clinical notes.\nInvestigate the linguistic and structural characteristics of generated clinical text.\nDevelop interpretable approaches to synthetic data evaluation.\nIdentify actionable insights to inform synthetic data generation and refinement."
+  },
+  {
+    "objectID": "projects/synthetic-clinical-notes.html#methodology",
+    "href": "projects/synthetic-clinical-notes.html#methodology",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
+    "section": "Methodology",
+    "text": "Methodology\n\nClinical note preprocessing.\nSynthetic clinical note generation.\nReal versus synthetic data classification.\nExplainable evaluation using XAI techniques."
+  },
+  {
+    "objectID": "projects/synthetic-clinical-notes.html#affiliation",
+    "href": "projects/synthetic-clinical-notes.html#affiliation",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
+    "section": "Affiliation",
+    "text": "Affiliation\nUniversity of Bristol - Pro-AI CDT."
+  },
+  {
+    "objectID": "projects/synthetic-clinical-notes.html#project-resources",
+    "href": "projects/synthetic-clinical-notes.html#project-resources",
+    "title": "Explainable Evaluation of Synthetic Clinical Notes",
+    "section": "Project Resources",
+    "text": "Project Resources\nView GitHub Repository"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research lies at the intersection of explainable artificial intelligence (XAI), synthetic data evaluation and trustworthy AI.\nI am particularly interested in understanding how explainable AI can move synthetic data evaluation beyond conventional aggregate metrics towards more transparent, interpretable and actionable assessments of synthetic data quality.\nMy broader research interests include:\n\nExplainable Artificial Intelligence (XAI)\nSynthetic Data Generation and Evaluation\nLarge Language Models (LLMs)\nNatural Language Processing (NLP)\nTrustworthy and Responsible AI"
+  },
+  {
+    "objectID": "research.html#research-overview",
+    "href": "research.html#research-overview",
+    "title": "Research",
+    "section": "",
+    "text": "My research lies at the intersection of explainable artificial intelligence (XAI), synthetic data evaluation and trustworthy AI.\nI am particularly interested in understanding how explainable AI can move synthetic data evaluation beyond conventional aggregate metrics towards more transparent, interpretable and actionable assessments of synthetic data quality.\nMy broader research interests include:\n\nExplainable Artificial Intelligence (XAI)\nSynthetic Data Generation and Evaluation\nLarge Language Models (LLMs)\nNatural Language Processing (NLP)\nTrustworthy and Responsible AI"
+  },
+  {
+    "objectID": "research.html#my-current-research-within-the-cdt",
+    "href": "research.html#my-current-research-within-the-cdt",
+    "title": "Research",
+    "section": "My Current Research within the CDT",
+    "text": "My Current Research within the CDT\n\nExplainable Evaluation of Synthetic Data\nSynthetic data is increasingly being used as an alternative to real-world data, particularly in domains where data availability, privacy and accessibility present significant challenges.\nHowever, existing evaluation approaches predominantly rely on aggregate metrics, which may provide limited insight into the underlying differences between real and synthetic data.\nMy research investigates how explainable AI techniques can be used to:\n\nIdentify and characterise differences between real and synthetic data.\nDevelop interpretable evaluation approaches at both dataset and individual record levels.\nUnderstand the factors influencing synthetic data quality.\nProvide actionable insights to inform synthetic data generation and refinement.\nExplore the generalisability of evaluation approaches across different domains and data modalities.\n\n\n\nCurrent Application: Synthetic Clinical Notes\nMy current work focuses on evaluating clinical notes generated by large language models.\nUsing clinical text as an initial application domain, I investigate how machine learning and explainability techniques can provide deeper insights into the similarities and differences between real and synthetically generated clinical documentation.\nThis work forms part of a broader research agenda aimed at developing explainable, transparent and trustworthy synthetic data evaluation methodologies."
+  },
+  {
+    "objectID": "research.html#relevant-research-i-have-done-previously",
+    "href": "research.html#relevant-research-i-have-done-previously",
+    "title": "Research",
+    "section": "Relevant Research I Have Done Previously",
+    "text": "Relevant Research I Have Done Previously\nDuring my MSc in Artificial Intelligence and Data Science, I undertook a research placement at the Jean Golding Institute, University of Bristol, where my research focused on generating synthetic tabular data using Generative Adversarial Networks (GANs).\nThis research introduced me to the challenges associated with synthetic data generation and laid the foundation for my current research interests in synthetic data evaluation and explainable artificial intelligence.\nIn recognition of my work, I received the award for Best Performance in the MSc Industrial Placement from Keele University."
+  },
+  {
+    "objectID": "research.html#research-by-others-im-building-on",
+    "href": "research.html#research-by-others-im-building-on",
+    "title": "Research",
+    "section": "Research by Others I’m Building On",
+    "text": "Research by Others I’m Building On\nMy research draws upon several interconnected areas of existing research:\n\nExplainable Artificial Intelligence: Understanding and interpreting machine learning models and their predictions.\nSynthetic Data Evaluation: Assessing fidelity, utility, diversity and privacy.\nCounterfactual Explanations: Exploring actionable changes that influence model predictions.\nLarge Language Model Evaluation: Understanding the quality and limitations of generated content.\nTrustworthy AI: Developing transparent, reliable and responsible AI methodologies."
+  },
+  {
+    "objectID": "research.html#future-research-directions",
+    "href": "research.html#future-research-directions",
+    "title": "Research",
+    "section": "Future Research Directions",
+    "text": "Future Research Directions\nAs my doctoral research progresses, I aim to explore the applicability of explainable evaluation approaches beyond textual data, including different domains, generative models and data modalities."
+  },
+  {
+    "objectID": "events.html",
+    "href": "events.html",
+    "title": "Events",
+    "section": "",
+    "text": "This page documents my participation in academic and research-related events, including conferences, workshops, seminars, summer schools and research presentations.\nThese activities provide opportunities to engage with the wider research community, exchange ideas, share research and explore developments in artificial intelligence.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBristol AI Summer School (BAIS) 2026\n\n\n\nA three-day summer school exploring Human-Centred Artificial Intelligence.\n\n\n\n\n\n\nSeptember 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html",
+    "href": "projects/synthetic-tabular-data.html",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "",
+    "text": "This project was conducted during my MSc research placement at the Jean Golding Institute, University of Bristol, in the summer of 2024.\nThe research focused on generating synthetic tabular data for electronic health records using Generative Adversarial Networks (GANs), alongside exploring approaches to benchmarking synthetic data quality."
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html#project-overview",
+    "href": "projects/synthetic-tabular-data.html#project-overview",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "",
+    "text": "This project was conducted during my MSc research placement at the Jean Golding Institute, University of Bristol, in the summer of 2024.\nThe research focused on generating synthetic tabular data for electronic health records using Generative Adversarial Networks (GANs), alongside exploring approaches to benchmarking synthetic data quality."
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html#research-objectives",
+    "href": "projects/synthetic-tabular-data.html#research-objectives",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "Research Objectives",
+    "text": "Research Objectives\n\nInvestigate generative approaches to synthetic tabular data.\nExplore the application of GANs to healthcare data.\nEvaluate and benchmark the quality of generated synthetic data.\nInvestigate the potential of synthetic data as an alternative to sensitive real-world datasets."
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html#affiliation",
+    "href": "projects/synthetic-tabular-data.html#affiliation",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "Affiliation",
+    "text": "Affiliation\nJean Golding Institute, University of Bristol.\nMSc Industrial Research Placement — Keele University."
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html#recognition",
+    "href": "projects/synthetic-tabular-data.html#recognition",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "Recognition",
+    "text": "Recognition\nAwarded Best Performance in the MSc Industrial Placement by Keele University."
+  },
+  {
+    "objectID": "projects/synthetic-tabular-data.html#project-resources",
+    "href": "projects/synthetic-tabular-data.html#project-resources",
+    "title": "Synthetic Tabular Data Generation using GANs",
+    "section": "Project Resources",
+    "text": "Project Resources\nView GitHub Repository"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a PhD researcher at the University of Bristol, affiliated with the UKRI AI Centre for Doctoral Training in Practice-Oriented Artificial Intelligence, funded by UK Research and Innovation (UKRI).\nMy research focuses on the explainable evaluation of synthetic data, exploring how explainable artificial intelligence (XAI) can be leveraged to understand, assess and improve the quality of synthetically generated data. My broader interests lie in developing transparent, interpretable and trustworthy artificial intelligence systems.\nBefore beginning my PhD, I completed an MSc in Artificial Intelligence and Data Science with Distinction at Keele University. During my master’s degree, I undertook a research placement at the Jean Golding Institute, University of Bristol, and received the award for Best Performance in the MSc Industrial Placement.\nI also have a professional background in data science and business intelligence"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "About Me",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nExplainable Artificial Intelligence (XAI)\nSynthetic Data Generation and Evaluation\nLarge Language Models (LLMs)\nNatural Language Processing (NLP)\nTrustworthy and Responsible AI"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nPhD in Practice-Oriented Artificial Intelligence\nUniversity of Bristol | 2025 – Present\nMSc Artificial Intelligence and Data Science (Distinction)\nKeele University | 2023 – 2024\nBSc Informatics and Computer Science\nStrathmore University | 2022"
+  },
+  {
+    "objectID": "index.html#awards-and-scholarships",
+    "href": "index.html#awards-and-scholarships",
+    "title": "About Me",
+    "section": "Awards and Scholarships",
+    "text": "Awards and Scholarships\n\nUKRI Doctoral Training Studentship\nBest Performance in the MSc Industrial Placement, Keele University\n\n\nThis website is authored in Quarto."
+  },
+  {
+    "objectID": "events/bais-summer-school-2026.html",
+    "href": "events/bais-summer-school-2026.html",
+    "title": "Bristol AI Summer School (BAIS) 2026",
+    "section": "",
+    "text": "I attended the Bristol AI Summer School (BAIS) 2026, jointly organised by the Interactive AI and Practice-Oriented AI Centres for Doctoral Training at the University of Bristol.\nThe three-day summer school focused on Human-Centred AI, bringing together researchers and experts from academia and industry to explore recent developments in artificial intelligence."
+  },
+  {
+    "objectID": "events/bais-summer-school-2026.html#event-overview",
+    "href": "events/bais-summer-school-2026.html#event-overview",
+    "title": "Bristol AI Summer School (BAIS) 2026",
+    "section": "",
+    "text": "I attended the Bristol AI Summer School (BAIS) 2026, jointly organised by the Interactive AI and Practice-Oriented AI Centres for Doctoral Training at the University of Bristol.\nThe three-day summer school focused on Human-Centred AI, bringing together researchers and experts from academia and industry to explore recent developments in artificial intelligence."
+  },
+  {
+    "objectID": "events/bais-summer-school-2026.html#event-details",
+    "href": "events/bais-summer-school-2026.html#event-details",
+    "title": "Bristol AI Summer School (BAIS) 2026",
+    "section": "Event Details",
+    "text": "Event Details\n\nDate: 8–10 September 2026\nLocation: Engineers’ House, Bristol, United Kingdom\nParticipation: Attendee"
+  },
+  {
+    "objectID": "events/bais-summer-school-2026.html#programme-highlights",
+    "href": "events/bais-summer-school-2026.html#programme-highlights",
+    "title": "Bristol AI Summer School (BAIS) 2026",
+    "section": "Programme Highlights",
+    "text": "Programme Highlights\n\nMultimodal explainability\nReasoning and generalisation in large language models\nHuman-centred artificial intelligence\nAI trust and security\nResponsible Research and Innovation (RRI)\nAI ethics and sustainability\nDoctoral research poster sessions"
+  },
+  {
+    "objectID": "events/bais-summer-school-2026.html#resources",
+    "href": "events/bais-summer-school-2026.html#resources",
+    "title": "Bristol AI Summer School (BAIS) 2026",
+    "section": "Resources",
+    "text": "Resources\nOfficial BAIS 2026 Programme"
   }
 ]
