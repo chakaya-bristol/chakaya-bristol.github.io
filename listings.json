@@ -1,0 +1,23 @@
+[
+  {
+    "listing": "/blog.html",
+    "items": []
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/synthetic-clinical-notes.html",
+      "/projects/synthetic-tabular-data.html"
+    ]
+  },
+  {
+    "listing": "/events.html",
+    "items": [
+      "/events/bais-summer-school-2026.html"
+    ]
+  }
+]

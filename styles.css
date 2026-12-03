@@ -1,0 +1,269 @@
+
+/* ==========================================
+   PERSONAL ACADEMIC WEBSITE
+   Nyamvula Chakaya
+   ========================================== */
+
+/* Colour palette */
+
+:root {
+    --accent: #722F37;
+    --accent-dark: #542229;
+    --background: #FAF9F6;
+    --sidebar-background: #F3EFEA;
+    --text-colour: #292929;
+    --muted: #6B6662;
+    --border-colour: #EAE4DC;
+}
+
+/* General appearance */
+
+body {
+    background-color: var(--background);
+    color: var(--text-colour);
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-top: 2.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-colour);
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: var(--accent) !important;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.navbar-brand {
+    font-family: "Georgia", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: white !important;
+}
+
+.navbar .nav-link {
+    color: #F5EDED !important;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: white !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Sidebar */
+
+#quarto-sidebar {
+    background-color: var(--sidebar-background);
+    border-right: 1px solid var(--border-colour);
+}
+
+.sidebar-logo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 25px auto;
+    border: 4px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-item {
+    margin-bottom: 8px;
+}
+
+.sidebar-item-text {
+    font-size: 0.95rem;
+}
+
+.sidebar-item a {
+    color: var(--accent);
+}
+
+.sidebar-item a:hover {
+    color: var(--accent-dark);
+}
+
+/* Main page content */
+
+main.content {
+    max-width: 950px;
+    padding-bottom: 60px;
+}
+
+p {
+    margin-bottom: 1.3rem;
+}
+
+/* Links */
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--accent-dark);
+    text-decoration: underline;
+}
+
+/* Project, publication and event listings */
+
+.quarto-post {
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border-colour);
+}
+
+.listing-title {
+    color: var(--accent);
+    font-family: "Georgia", serif;
+    font-weight: 600;
+}
+
+.listing-description {
+    color: var(--text-colour);
+}
+
+.listing-date,
+.listing-author {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* Category labels */
+
+.quarto-category,
+.listing-category {
+    background-color: #F0E5E6;
+    color: var(--accent) !important;
+    border: 1px solid #E2CDD0 !important;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    letter-spacing: 0.4px;
+}
+
+/* Table of contents */
+
+#TOC {
+    font-size: 0.85rem;
+}
+
+#TOC .nav-link.active {
+    color: var(--accent);
+    border-left-color: var(--accent);
+}
+
+/* Horizontal dividers */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border-colour);
+    margin: 30px 0;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .sidebar-logo {
+        width: 140px;
+        height: 140px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+}
+
+/* Final design refinements */
+
+/* Consistent body typography */
+main.content p,
+main.content li {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Profile picture */
+img.sidebar-logo {
+    width: 195px !important;
+    height: 195px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto 10px auto;
+}
+
+/* Reduce sidebar spacing */
+.sidebar-logo-link {
+    margin-bottom: 10px !important;
+    padding-bottom: 0 !important;
+}
+
+.sidebar-menu-container {
+    padding-top: 10px !important;
+    margin-top: 0 !important;
+}
+
+/* White search icon */
+#quarto-search,
+#quarto-search svg,
+.aa-DetachedSearchButtonIcon {
+    color: white !important;
+}
+
+/* Consistent table of contents colours */
+#TOC a {
+    color: #494949;
+}
+
+#TOC .nav-link.active {
+    color: #722F37 !important;
+    border-left-color: #722F37 !important;
+}
+
+/* Improve content readability */
+main.content {
+    max-width: 900px;
+}
+
+/* Sidebar link spacing */
+.sidebar-item {
+    margin-bottom: 6px;
+}
